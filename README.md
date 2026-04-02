@@ -1,4 +1,3 @@
-# Model-for-Transfer-Learning
 # 🦠 Covid-19 Detection using Transfer Learning (DenseNet121)
 
 ## 📌 Loyiha haqida
